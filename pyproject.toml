@@ -1,7 +1,7 @@
 [project]
 name = "python-kata"
 version = "0.0.1"
-requires-python = "==3.12.*"
+requires-python = "==3.15.*"
 description = "A collection of coding katas from [Agile Technical Practices Distilled](https://leanpub.com/agiletechnicalpracticesdistilled)"
 authors = [
     { name = "Pedro M Santos", email = "pedromsantos@users.noreply.github.com" },

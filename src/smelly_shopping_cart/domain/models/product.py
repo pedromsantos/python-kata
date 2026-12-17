@@ -4,5 +4,5 @@ class Product:
         self.name = name
         self.price = price
 
-    def equals(self, other: "Product") -> bool:
+    def equals(self, other: Product) -> bool:
         return self.code == other.code

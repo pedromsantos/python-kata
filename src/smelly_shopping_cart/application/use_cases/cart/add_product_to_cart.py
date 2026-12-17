@@ -1,7 +1,9 @@
-from typing import ClassVar
+from typing import TYPE_CHECKING, ClassVar
 
 from smelly_shopping_cart.domain.models.product import Product
-from smelly_shopping_cart.domain.repositories.shopping_cart_repository import ShoppingCartRepository
+
+if TYPE_CHECKING:
+    from smelly_shopping_cart.domain.repositories.shopping_cart_repository import ShoppingCartRepository
 
 
 class _ProductCatalog:

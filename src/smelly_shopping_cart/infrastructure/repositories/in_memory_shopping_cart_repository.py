@@ -1,4 +1,7 @@
-from smelly_shopping_cart.domain.models.cart import Cart
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from smelly_shopping_cart.domain.models.cart import Cart
 
 _carts: dict[str, Cart] = {}
 

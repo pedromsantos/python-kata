@@ -37,14 +37,14 @@ class Game:
         if player == self.last_player:
             raise Exception("Invalid next player")
 
-    def _validate_position_is_empty(self, coordinate: "Coordinate"):
+    def _validate_position_is_empty(self, coordinate: Coordinate):
         if self.board.is_tile_played_at(coordinate):
             raise Exception("Invalid position")
 
     def _update_last_player(self, player: Player):
         self.last_player = player
 
-    def _update_board(self, tile: "Tile"):
+    def _update_board(self, tile: Tile):
         self.board.add_tile_at(tile)
 
     def winner(self):
@@ -56,7 +56,7 @@ class Coordinate:
         self.x = x
         self.y = y
 
-    def equal(self, other: "Coordinate"):
+    def equal(self, other: Coordinate):
         return self.x == other.x and self.y == other.y
 
 
@@ -69,10 +69,10 @@ class Tile:
     def is_not_empty(self):
         return self.player != NO_PLAYER
 
-    def has_same_player_as(self, other: "Tile"):
+    def has_same_player_as(self, other: Tile):
         return self.player == other.player
 
-    def has_same_coordinates_as(self, other: "Tile"):
+    def has_same_coordinates_as(self, other: Tile):
         return self.coordinate.equal(other.coordinate)
 
     def update_player(self, new_player: Player):

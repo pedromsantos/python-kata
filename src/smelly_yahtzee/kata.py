@@ -7,7 +7,7 @@ class Die:
     def __init__(self, value: int) -> None:
         self.value = value
 
-    def equals(self, other: "Die") -> bool:
+    def equals(self, other: Die) -> bool:
         return self.value == other.value
 
 

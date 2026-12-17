@@ -1,7 +1,11 @@
 """Chef selects how to cook depending on the oven it receives."""
 
+from typing import TYPE_CHECKING
+
 from smelly_solid.lsp.microwave import Microwave
-from smelly_solid.lsp.oven import Oven
+
+if TYPE_CHECKING:
+    from smelly_solid.lsp.oven import Oven
 
 
 # The isinstance special-case here is the diagnostic signature of the

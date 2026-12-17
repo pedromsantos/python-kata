@@ -1,12 +1,16 @@
 import random
-from collections.abc import Callable
 from dataclasses import dataclass
+from typing import TYPE_CHECKING
 
 from smelly_shopping_cart.application.use_cases.cart.order_clock import OrderClock
-from smelly_shopping_cart.domain.ports.clock import Clock
-from smelly_shopping_cart.domain.ports.notification_port import NotificationPort
-from smelly_shopping_cart.domain.repositories.shopping_cart_repository import ShoppingCartRepository
 from smelly_shopping_cart.infrastructure.gateways.email_notification_gateway import EmailNotificationGateway
+
+if TYPE_CHECKING:
+    from collections.abc import Callable
+
+    from smelly_shopping_cart.domain.ports.clock import Clock
+    from smelly_shopping_cart.domain.ports.notification_port import NotificationPort
+    from smelly_shopping_cart.domain.repositories.shopping_cart_repository import ShoppingCartRepository
 
 
 @dataclass

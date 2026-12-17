@@ -90,7 +90,7 @@ class Coordinate:
     x: int
     y: int
 
-    def equals(self, other: "Coordinate") -> bool:
+    def equals(self, other: Coordinate) -> bool:
         return self.x == other.x and self.y == other.y
 
 
