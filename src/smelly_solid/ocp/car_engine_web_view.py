@@ -1,6 +1,9 @@
 """Web view for the OCP violation kata."""
 
-from smelly_solid.ocp.car_engine_view_model import CarEngineViewModel
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from smelly_solid.ocp.car_engine_view_model import CarEngineViewModel
 
 
 class CarEngineWebView:

@@ -1,6 +1,9 @@
-from smelly_shopping_cart.domain.models.line_item import LineItem
-from smelly_shopping_cart.domain.ports.notification_port import NotificationPort
-from smelly_shopping_cart.domain.services.promotion_engine import PromotionEngine
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from smelly_shopping_cart.domain.models.line_item import LineItem
+    from smelly_shopping_cart.domain.ports.notification_port import NotificationPort
+    from smelly_shopping_cart.domain.services.promotion_engine import PromotionEngine
 
 
 class CartSummaryNotifier:

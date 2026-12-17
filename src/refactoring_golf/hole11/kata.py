@@ -45,7 +45,7 @@ class Game:
     def _update_last_player(self, player: Player):
         self.last_player = player
 
-    def _update_board(self, tile: "Tile"):
+    def _update_board(self, tile: Tile):
         self.board.add_tile_at(tile)
 
     def winner(self):
@@ -62,10 +62,10 @@ class Tile:
     def is_not_empty(self):
         return self.player != NO_PLAYER
 
-    def has_same_player_as(self, other: "Tile"):
+    def has_same_player_as(self, other: Tile):
         return self.player == other.player
 
-    def has_same_coordinates_as(self, other: "Tile"):
+    def has_same_coordinates_as(self, other: Tile):
         return self.x == other.x and self.y == other.y
 
     def update_player(self, new_player: Player):

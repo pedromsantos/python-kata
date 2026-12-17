@@ -1,6 +1,7 @@
-from typing import Protocol
+from typing import TYPE_CHECKING, Protocol
 
-from smelly_shopping_cart.domain.models.cart import Cart
+if TYPE_CHECKING:
+    from smelly_shopping_cart.domain.models.cart import Cart
 
 
 class ShoppingCartRepository(Protocol):

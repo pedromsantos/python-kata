@@ -1,6 +1,8 @@
 import math
+from typing import TYPE_CHECKING
 
-from smelly_shopping_cart.domain.models.line_item import LineItem
+if TYPE_CHECKING:
+    from smelly_shopping_cart.domain.models.line_item import LineItem
 
 
 class PromotionEngine:

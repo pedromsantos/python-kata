@@ -1,8 +1,12 @@
 """Controller demonstrating an Open/Closed Principle violation."""
 
+from typing import TYPE_CHECKING
+
 from smelly_solid.ocp.car_engine_print_view import CarEnginePrintView
-from smelly_solid.ocp.car_engine_view_model import CarEngineViewModel
 from smelly_solid.ocp.car_engine_web_view import CarEngineWebView
+
+if TYPE_CHECKING:
+    from smelly_solid.ocp.car_engine_view_model import CarEngineViewModel
 
 
 # OCP violation: every new report format needs a new method on this

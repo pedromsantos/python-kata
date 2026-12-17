@@ -1,8 +1,7 @@
 # ruff: noqa: PLR2004
 import time
 from types import SimpleNamespace
-
-import pytest
+from typing import TYPE_CHECKING
 
 from smelly_shopping_cart.domain.models.cart import Cart
 from smelly_shopping_cart.domain.models.product import Product
@@ -10,6 +9,9 @@ from smelly_shopping_cart.infrastructure.gateways.email_notification_gateway imp
 from smelly_shopping_cart.infrastructure.repositories.in_memory_shopping_cart_repository import (
     InMemoryShoppingCartRepository,
 )
+
+if TYPE_CHECKING:
+    import pytest
 
 DEFAULT_CUSTOMER_EMAIL = "customer@example.com"
 
