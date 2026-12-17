@@ -23,8 +23,9 @@ dev = [
 ]
 
 [tool.mutmut]
-paths_to_mutate = ["src/gilded_rose/kata.py"]
-tests_dir = ["src/gilded_rose/test"]
+source_paths = ["src/gilded_rose/kata.py"]
+pytest_add_cli_args_test_selection = ["src/gilded_rose/test"]
+also_copy = ["src/gilded_rose/test"]
 
 [tool.pytest.ini_options]
 # addopts = "--cov=src --cov-report html --cov-fail-under=47"
